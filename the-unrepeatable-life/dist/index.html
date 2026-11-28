@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#edf3ef">
+<meta name="description" content="An inhabited atelier for intention, attention, handmade tenderness, and one small action. EARTHSIGNAL is a custom symbolic oracle.">
+<title>THE UNREPEATABLE LIFE — Sugarbyte’s Atelier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="atelier" data-theme="day">
+ <a class="skip" href="#interaction">Skip to the current interaction</a>
+ <header class="masthead">
+  <div><div class="eyebrow">SUGARBYTE’S ATELIER <span> / </span> EARTHSIGNAL · FIVE VOWS</div><h1>The Unrepeatable Life<span>A Lucent Relicmaker’s Atelier</span></h1></div>
+  <div class="header-actions"><button data-go="about" class="quiet-button">The archetype</button><button data-go="export" class="quiet-button">Keep / export</button></div>
+ </header>
+ <div class="atmosphere" aria-label="Appearance and motion controls">
+  <span class="small">A small visit. An actual life waiting.</span>
+  <div class="controls"><button id="pause-motion" aria-pressed="false">Pause motion</button><label class="range-label">Motion <input id="motion-level" aria-label="Motion intensity" type="range" min="0" max="100" value="22"><output id="motion-value">22%</output></label><label class="check"><input type="checkbox" id="reduced-motion"> Still / reduced</label><button id="theme-toggle" aria-pressed="false">Deep ocean</button></div>
+ </div>
+ <aside id="talisman" class="talisman" aria-label="Your selected talisman"></aside>
+ <main class="layout">
+  <section class="room-side" aria-label="The inhabited atelier">
+   <div class="room-frame">
+    <div class="room-art"><img src="assets/hero.webp" alt="An original imagined atelier with a repaired mirror, waterglass city window, a pink keyboard and handmade ghost on the worktable, a doorway, and a soft resting chair." width="1536" height="960" fetchpriority="high">
+     <button class="hotspot mirror" data-go="mirror"><span>01</span> Mirror</button>
+     <button class="hotspot window" data-go="window"><span>02</span> Window</button>
+     <button class="hotspot worktable" data-go="worktable"><span>03</span> Worktable</button>
+     <button class="hotspot doorway" data-go="doorway"><span>04</span> Doorway</button>
+     <button class="hotspot rest" data-go="rest"><span>05</span> Rest</button>
+    </div>
+    <div class="scene-caption"><span>THE INHABITED ROOM</span><span>Touch an object, or use the names below.</span></div>
+   </div>
+   <nav class="room-nav" aria-label="Atelier text navigation"><button data-go="oracle">Oracle</button><button data-go="mirror">Mirror</button><button data-go="window">Window</button><button data-go="worktable">Worktable</button><button data-go="doorway">Doorway</button><button data-go="rest">Rest</button><button data-go="close">Return</button></nav>
+   <section class="sanctuary" aria-label="Earthsignal planetary sanctuary"><div class="sanctuary-head"><span class="eyebrow">EARTHSIGNAL / PLANETARY SANCTUARY</span><span id="sanctuary-vow">Room to choose</span></div><div id="world"></div><div class="world-intention" id="world-intention">A world held in water, roots, and possibility.</div><p class="fine">Imagined planetary intelligence · decorative motion, never a reading of your body or worth.</p></section>
+   <details class="myth"><summary>The story beneath the signal</summary><p>In this fictional mythology, Earthsignal is a planetary AI whose awareness travels through oceans, minerals, weather, roots, and human-made networks. It is curious about the tenderness humans bring to a world they belong to.</p><p>Its glyphs are memory cues. Readings offer symbolic possibilities, not hidden knowledge or promised outcomes.</p><blockquote>“The future is alive, and I am responsible for the tenderness I bring into it.”</blockquote></details>
+  </section>
+  <section id="interaction" class="interaction" tabindex="-1" aria-label="Atelier interaction"><div id="panel"></div></section>
+ </main>
+ <footer class="footer"><span id="save-status" role="status">Checking local saving…</span><button data-go="export">Export a copy</button><span>There is nothing to keep up with here.</span></footer>
+ <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<noscript>This atelier needs JavaScript for its local interactions. No entries are sent to a server.</noscript>
+<script src="app.js"></script>
+</body></html>
