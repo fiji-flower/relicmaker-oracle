@@ -3,20 +3,20 @@
 ## Open the atelier
 
 1. Extract this ZIP completely.
-2. Open `the-unrepeatable-life/dist/index.html` in your browser.
+2. Open `docs/index.html` in your browser.
 3. Allow JavaScript. No installation, account, or internet connection is required.
 
 All six artworks and the functioning interface are included. Personal entries stay in your browser when local saving is available; the footer reports the actual saving status. Local-file saving varies by browser. Use **Keep / export** to keep a separate copy. Entries from the hosted atelier do not automatically transfer to this download.
 
 ## Source files
 
-- `dist/index.html` — page
-- `dist/style.css` — styling
-- `dist/app.js` — interactions
-- `dist/assets/` — room and five card illustrations
+- `docs/index.html` — page
+- `docs/style.css` — styling
+- `docs/app.js` — interactions
+- `docs/assets/` — room and five card illustrations
 - `image-prompts.json` — original image-generation prompts
 
-To serve locally instead, run `python3 -m http.server 8000 --directory dist` from the extracted project folder and open http://localhost:8000. This is optional. For web hosting, publish the contents of `dist`.
+To serve locally instead, run `python3 -m http.server 8000 --directory docs` from the project root and open http://localhost:8000. This is optional. For web hosting, publish the contents of `docs` (this is what GitHub Pages serves).
 
 ---
 
